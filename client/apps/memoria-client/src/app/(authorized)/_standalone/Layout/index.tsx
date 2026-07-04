@@ -25,6 +25,12 @@ export const Layout = ({
           onPress={() => router.push('/timeline')}
         />
         <BottomNavigation.Item
+          active={pathname === '/week'}
+          label={t('w.week')}
+          icon="article"
+          onPress={() => router.push('/week')}
+        />
+        <BottomNavigation.Item
           active={pathname.startsWith('/albums') || pathname.startsWith('/media')}
           label={t('w.albums')}
           icon="image-album"

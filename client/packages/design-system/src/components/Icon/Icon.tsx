@@ -13,6 +13,7 @@ import News from '@spectrum-icons/workflow/News';
 import Add from '@spectrum-icons/workflow/Add';
 import Back from '@spectrum-icons/workflow/Back';
 import ChevronLeft from '@spectrum-icons/workflow/ChevronLeft';
+import ChevronRight from '@spectrum-icons/workflow/ChevronRight';
 import SelectAdd from '@spectrum-icons/workflow/SelectAdd';
 import Cancel from '@spectrum-icons/workflow/Cancel';
 import Delete from '@spectrum-icons/workflow/Delete';
@@ -35,6 +36,7 @@ const IconMap = {
   news: News,
   back: Back,
   'chevron-left': ChevronLeft,
+  'chevron-right': ChevronRight,
   'select-add': SelectAdd,
   cancel: Cancel,
   delete: Delete,
